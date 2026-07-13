@@ -1,4 +1,4 @@
-# 📈 Stock Market Analysis & Next-Day Closing Price Prediction
+#  Stock Market Analysis & Next-Day Closing Price Prediction
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?logo=googlecolab&logoColor=white)
@@ -12,7 +12,7 @@ An end-to-end Data Science project that analyzes historical stock market data an
 
 ---
 
-# 📑 Table of Contents
+#  Table of Contents
 
 - Project Overview
 - Business Problem
@@ -33,7 +33,7 @@ An end-to-end Data Science project that analyzes historical stock market data an
 
 ---
 
-# 📌 Project Overview
+#  Project Overview
 
 Stock market forecasting is one of the most challenging problems in financial analytics because stock prices are influenced by many factors such as company performance, macroeconomic conditions, and investor sentiment.
 
@@ -53,7 +53,7 @@ The project covers:
 
 ---
 
-# 🎯 Business Problem
+#  Business Problem
 
 The objective of this project is to estimate the next trading day's closing stock price based on historical market information.
 
@@ -66,7 +66,7 @@ The project answers several questions:
 
 ---
 
-# 📊 Dataset
+#  Dataset
 
 **Source**
 
@@ -91,7 +91,7 @@ Dataset Features:
 
 ---
 
-# 🛠 Technology Stack
+#  Technology Stack
 
 | Category | Technology |
 |----------|------------|
@@ -106,7 +106,7 @@ Dataset Features:
 
 ---
 
-# ⚙️ Project Workflow
+#  Project Workflow
 
 ```text
 Business Understanding
@@ -150,7 +150,7 @@ Business Insight
 
 ---
 
-# 📈 Exploratory Data Analysis (EDA)
+#  Exploratory Data Analysis (EDA)
 
 The exploratory analysis includes:
 
@@ -166,7 +166,7 @@ The exploratory analysis includes:
 
 ---
 
-# ⚙️ Feature Engineering
+#  Feature Engineering
 
 The following financial indicators were created:
 
@@ -180,7 +180,7 @@ These engineered features improve the predictive capability of the machine learn
 
 ---
 
-# 🤖 Machine Learning Models
+#  Machine Learning Models
 
 The following regression algorithms were implemented:
 
@@ -192,13 +192,13 @@ The best-performing model was selected using multiple evaluation metrics.
 
 ---
 
-# 🎯 Hyperparameter Tuning
+#  Hyperparameter Tuning
 
 Random Forest was optimized using **RandomizedSearchCV** to identify the most suitable parameter combination.
 
 ---
 
-# ⏳ Time Series Cross Validation
+#  Time Series Cross Validation
 
 Unlike ordinary datasets, stock prices are sequential.
 
@@ -206,7 +206,7 @@ This project uses **TimeSeriesSplit** to preserve chronological order and reduce
 
 ---
 
-# 📊 Model Evaluation
+#  Model Evaluation
 
 The models were evaluated using:
 
@@ -217,7 +217,7 @@ The models were evaluated using:
 
 ---
 
-# 🔮 Next-Day Closing Price Prediction
+#  Next-Day Closing Price Prediction
 
 The trained model estimates the next trading day's closing price based on the most recent historical observations.
 
@@ -225,7 +225,7 @@ The prediction demonstrates how machine learning techniques can be applied to fi
 
 ---
 
-# 💼 Business Insight
+#  Business Insight
 
 Key findings from this project include:
 
@@ -239,7 +239,7 @@ The developed model should be considered a supporting analytical tool rather tha
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
 ```text
 stock-market-analysis
@@ -255,7 +255,7 @@ stock-market-analysis
 
 ---
 
-# 🚀 Future Improvements
+#  Future Improvements
 
 Possible future enhancements include:
 
@@ -270,7 +270,7 @@ Possible future enhancements include:
 
 ---
 
-# 👨‍💻 Author
+#  Author
 
 **Ahmad Tibyan Hakim**
 
